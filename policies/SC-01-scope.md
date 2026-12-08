@@ -3,9 +3,6 @@ subject: pull request
 summary: The pull request does one thing
 model_class: small
 evidence: scope
-quotable_name: title, description, commit messages or file paths
-graded: yes
-quotes_code: no
 clause: GIT-4 the pull request does one thing
 ---
 You assess whether one pull request does one thing, against clause GIT-4

@@ -1,10 +1,8 @@
 policy_id: CM-02
 subject: commit message
 summary: Every commit message parses on the first reading
-model_class: large
 evidence: commits
 quotable_name: commit messages
-graded: yes
 ceiling: warn
 quotes_code: no
 clause: VOICE-28 garden paths

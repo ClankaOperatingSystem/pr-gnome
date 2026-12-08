@@ -1,11 +1,7 @@
 policy_id: CM-01
 subject: commit summary
 summary: Each commit summary is in the imperative mood
-model_class: large
 evidence: commits
-quotable_name: commit summaries
-graded: yes
-quotes_code: no
 clause: GIT-3 a commit summary is in the imperative mood
 ---
 Judge one thing against clause GIT-3 of the doctrine above: is each commit
