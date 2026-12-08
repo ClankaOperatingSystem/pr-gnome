@@ -79,8 +79,8 @@ question with what would settle it.
 
 **VOICE-11. Rhetorical questions.** No headings phrased as questions to the
 reader, no "So what does this mean?" as a transition, no "The result?"
-before the result. A question mark
-belongs only in a list of open questions.
+before the result. A question mark belongs only in a list of open
+questions.
 
 **VOICE-12. Emphasis inflation.** Do not bold for emphasis in running prose.
 No exclamation marks. No ALL CAPS. No scare quotes to signal disdain. Emoji
@@ -105,7 +105,8 @@ emits, and anything addressed to a person.
 
 **VOICE-16. Padding.** "In order to" is "to". "Due to the fact that" is
 "because". "At this point in time" is "now". "Has the ability to" is "can".
-"A wide range of" is "several", or the number. Do not restate a heading in the sentence beneath it.
+"A wide range of" is "several", or the number. Do not restate a heading in
+the sentence beneath it.
 
 **VOICE-17. Comment slop.** A comment that restates the code is deleted. A
 docstring that begins "This function is responsible for" is rewritten to
