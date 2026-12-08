@@ -87,6 +87,12 @@ slop word goes on the VOICE-24 list. A policy judges the clause only
 once its header lists it, and a seeded case and a clean case show the
 judge the difference.
 
+Another gnome may take VOICE clauses from here at a tag, with a
+`shares:` line in its manifest, in place of a copy of its own. A change
+to a VOICE clause reaches that gnome when it moves the tag, so a
+clause's text says what it means without naming this gnome's kinds of
+text.
+
 ## Checks
 
     uv run --with pytest pytest -q

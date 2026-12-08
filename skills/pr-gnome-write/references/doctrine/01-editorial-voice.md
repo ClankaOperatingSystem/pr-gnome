@@ -68,8 +68,9 @@ statement; "a bar that passes twice is not a bar that holds" is the maxim
 made from it. The text keeps the statement.
 
 **VOICE-9. Filler openers.** No "Basically", "Essentially", "Simply put",
-"At its core", "In essence", "Let's dive in", "In today's landscape". Delete
-the opener and start at the noun.
+"At its core", "In essence", "Let's dive in", "In today's landscape",
+"In an increasingly digital world", "Here's the thing". Delete the opener
+and start at the noun.
 
 **VOICE-10. Hedging.** No "it's worth noting that",
 "it should be mentioned", "arguably", "somewhat", "fairly", "quite",
@@ -77,7 +78,8 @@ the opener and start at the noun.
 question with what would settle it.
 
 **VOICE-11. Rhetorical questions.** No headings phrased as questions to the
-reader, no "So what does this mean?" as a transition. A question mark
+reader, no "So what does this mean?" as a transition, no "The result?"
+before the result. A question mark
 belongs only in a list of open questions.
 
 **VOICE-12. Emphasis inflation.** Do not bold for emphasis in running prose.
@@ -103,7 +105,7 @@ emits, and anything addressed to a person.
 
 **VOICE-16. Padding.** "In order to" is "to". "Due to the fact that" is
 "because". "At this point in time" is "now". "Has the ability to" is "can".
-Do not restate a heading in the sentence beneath it.
+"A wide range of" is "several", or the number. Do not restate a heading in the sentence beneath it.
 
 **VOICE-17. Comment slop.** A comment that restates the code is deleted. A
 docstring that begins "This function is responsible for" is rewritten to
@@ -128,16 +130,18 @@ state a separate fact.
 A sentence with an em dash is almost always two sentences. Write two.
 
 **VOICE-22. Telling the reader what they think.** No "and that is what you
-really want", no "you might be wondering", no "the astute reader will
-notice". State the thing.
+really want", no "you might be wondering", no "as you'd expect", no "what
+nobody tells you", no "the astute reader will notice". State the thing.
 
 **VOICE-24. Slop vocabulary.** Words that fill the place of a specific
 word:
 "leverage" for "use", "utilise" for "use", "honest" for "accurate", "delve", "unpack", "landscape",
 "realm", "tapestry", "testament to", "journey", "seamlessly", "robustly",
 "holistic", "synergy", "paradigm", "game-changing", "best-in-class",
-"cutting-edge", "elevate", "empower", "unlock", "supercharge". Each entry
-adds nothing to the sentence it is in.
+"cutting-edge", "elevate", "empower", "unlock", "supercharge", "navigate"
+for anything but a route, "ecosystem" for anything but living things,
+"streamline", "harness", "foster", "transformative", "world-class",
+"future-proof", "end-to-end". Each entry adds nothing to the sentence it is in.
 
 **VOICE-25. Because we can.** A change justified by its own availability is
 not justified. No "because we can", no "why not", no "it seemed like a good
