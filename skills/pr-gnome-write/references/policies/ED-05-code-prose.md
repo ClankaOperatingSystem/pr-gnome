@@ -1,10 +1,8 @@
 policy_id: ED-05
 subject: comment or document
 summary: The comments, docstrings and documents that a change adds are plain to read
-model_class: medium
 evidence: patches
 quotable_name: patches
-graded: yes
 ceiling: warn
 quotes_code: yes
 clause: VOICE-28 garden paths

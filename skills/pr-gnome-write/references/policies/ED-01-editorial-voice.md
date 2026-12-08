@@ -3,9 +3,6 @@ subject: description
 summary: The title and description are plain and factual
 model_class: large
 evidence: description
-quotable_name: title or description
-graded: yes
-quotes_code: no
 clause: VOICE-6 marketing register
 clause: VOICE-7 self-congratulation
 clause: VOICE-9 filler openers

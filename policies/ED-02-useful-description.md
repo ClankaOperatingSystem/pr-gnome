@@ -1,10 +1,7 @@
 policy_id: ED-02
 subject: description
 summary: The description should state what is not obvious from the diff. Do not simply describe the diff
-model_class: medium
 evidence: scope
-quotable_name: title, description, commit messages or file paths
-graded: yes
 ceiling: warn
 quotes_code: no
 clause: VOICE-2 say it once

@@ -1,11 +1,7 @@
 policy_id: ED-06
 subject: description
 summary: The title and description read as natural English that a person would say
-model_class: medium
 evidence: description
-quotable_name: title or description
-graded: yes
-quotes_code: no
 clause: VOICE-30 natural English
 clause: VOICE-31 ordinary phrasing
 clause: VOICE-32 clear reference

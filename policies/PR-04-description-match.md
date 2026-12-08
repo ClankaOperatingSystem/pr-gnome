@@ -3,9 +3,6 @@ subject: description
 summary: The description matches the diff
 model_class: small
 evidence: patches
-quotable_name: title, description, commit messages, file paths or patches
-graded: yes
-quotes_code: yes
 clause: GIT-5 the description matches the diff
 ---
 You assess whether one pull request's description matches its

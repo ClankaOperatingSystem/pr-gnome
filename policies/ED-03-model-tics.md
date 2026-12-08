@@ -1,11 +1,7 @@
 policy_id: ED-03
 subject: description
 summary: The title and description have none of the habits of machine-written prose
-model_class: medium
 evidence: description
-quotable_name: title or description
-graded: yes
-quotes_code: no
 clause: VOICE-8 aphorism and epigram
 clause: VOICE-20 rhetorical triples
 clause: VOICE-22 telling the reader what they think

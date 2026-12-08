@@ -4,8 +4,6 @@ summary: Each commit is one reason that a reviewer can follow as a whole
 model_class: large
 evidence: scope
 quotable_name: commit messages
-graded: yes
-quotes_code: no
 clause: GIT-4 a commit is one reason's worth of change
 ---
 Judge each commit against clause GIT-4 of the doctrine above. The clause
